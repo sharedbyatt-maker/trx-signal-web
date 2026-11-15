@@ -1,0 +1,124 @@
+{
+  "schema": "kronos-round-snapshot-v1",
+  "data_source": "big-small-walk",
+  "model": "Kronos-mini",
+  "timeframe_minutes": 1,
+  "origin_issue": "20261115103010184",
+  "forecast_close": [
+    76.26,
+    76.1122,
+    77.1634,
+    76.2634,
+    76.1132,
+    75.9798,
+    75.9015,
+    75.8562,
+    75.8276,
+    74.4165,
+    74.134,
+    74.0222
+  ],
+  "forecast_ohlc": [
+    {
+      "open": 76.3631,
+      "high": 76.6333,
+      "low": 75.7386,
+      "close": 76.26
+    },
+    {
+      "open": 76.1248,
+      "high": 76.4434,
+      "low": 75.5747,
+      "close": 76.1122
+    },
+    {
+      "open": 76.2839,
+      "high": 77.2028,
+      "low": 76.2211,
+      "close": 77.1634
+    },
+    {
+      "open": 76.996,
+      "high": 77.0099,
+      "low": 75.8953,
+      "close": 76.2634
+    },
+    {
+      "open": 76.188,
+      "high": 76.4726,
+      "low": 75.5917,
+      "close": 76.1132
+    },
+    {
+      "open": 75.9667,
+      "high": 76.2988,
+      "low": 75.4419,
+      "close": 75.9798
+    },
+    {
+      "open": 75.8684,
+      "high": 76.2114,
+      "low": 75.3634,
+      "close": 75.9015
+    },
+    {
+      "open": 75.8068,
+      "high": 76.1599,
+      "low": 75.3148,
+      "close": 75.8562
+    },
+    {
+      "open": 75.7754,
+      "high": 76.1311,
+      "low": 75.2854,
+      "close": 75.8276
+    },
+    {
+      "open": 75.2627,
+      "high": 75.3187,
+      "low": 74.254,
+      "close": 74.4165
+    },
+    {
+      "open": 74.2642,
+      "high": 74.5344,
+      "low": 73.8475,
+      "close": 74.134
+    },
+    {
+      "open": 73.9847,
+      "high": 74.296,
+      "low": 73.6891,
+      "close": 74.0222
+    }
+  ],
+  "generated_at_utc": "2026-11-15T03:04:41.690652+00:00",
+  "seed": 0,
+  "torch_version": "2.15.0+cpu",
+  "model_revision": "f4e68697d9d5aed55cef5c96aabc3376bcad9f81",
+  "tokenizer_revision": "26966d0035065a0cae0ebad7af8ece35bc1fb51c",
+  "origin_bar_time_local": "2026-11-15T09:33:00",
+  "source_timezone": "Asia/Yangon",
+  "origin_close": 76.0,
+  "input_sha256": "c63d784cd41b1980ef376d37dd478a26033bd271b46029171705a8f07740af24",
+  "forecast_delta": [
+    0.26,
+    0.1122,
+    1.1634,
+    0.2634,
+    0.1132,
+    -0.0202,
+    -0.0985,
+    -0.1438,
+    -0.1724,
+    -1.5835,
+    -1.866,
+    -1.9778
+  ],
+  "inference_seconds": 0.85,
+  "lookback_bars": 256,
+  "source": "official-kronos-inference-cpu",
+  "research_only": true,
+  "run_url": "https://github.com/sharedbyatt-maker/trx-signal-web/actions/runs/43670600297",
+  "code_revision": "6322c1cd18fde6414e8989f5b012e1c7758479ac"
+}
