@@ -1,18 +1,18 @@
 {
-  "attempt_at_utc": "2026-11-18T23:52:52.949855+00:00",
+  "attempt_at_utc": "2026-11-19T04:35:57.373119+00:00",
   "status": "ready",
   "timeframes": {
     "1": {
-      "attempt_at_utc": "2026-11-18T23:53:11.565369+00:00",
+      "attempt_at_utc": "2026-11-19T04:36:19.885762+00:00",
       "status": "ready",
       "timeframe": 1,
-      "latest_file": "forecasts/20261118103011433-1-5bf97ce31efa1527.json"
+      "latest_file": "forecasts/20261119103010276-1-37a2913d70f39bfc.json"
     },
     "5": {
-      "attempt_at_utc": "2026-11-18T23:52:53.578198+00:00",
+      "attempt_at_utc": "2026-11-19T04:35:59.239957+00:00",
       "status": "ready",
       "timeframe": 5,
-      "latest_file": "forecasts/20261118103011432-5-0fed8ded305d58fe.json"
+      "latest_file": "forecasts/20261119103010275-5-30dbd86a60318bf8.json"
     }
   },
   "schedule_minutes": 5,
