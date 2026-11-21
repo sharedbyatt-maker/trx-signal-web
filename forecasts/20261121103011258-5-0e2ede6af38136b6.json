@@ -1,0 +1,124 @@
+{
+  "schema": "kronos-round-snapshot-v1",
+  "data_source": "big-small-walk",
+  "model": "Kronos-mini",
+  "timeframe_minutes": 5,
+  "origin_issue": "20261121103011258",
+  "forecast_close": [
+    28.6109,
+    32.2592,
+    32.8518,
+    33.391,
+    31.058,
+    31.993,
+    32.5883,
+    31.4681,
+    31.4036,
+    31.3306,
+    31.2751,
+    31.2468
+  ],
+  "forecast_ohlc": [
+    {
+      "open": 27.6638,
+      "high": 29.4928,
+      "low": 27.0942,
+      "close": 28.6109
+    },
+    {
+      "open": 28.9957,
+      "high": 32.8722,
+      "low": 28.4981,
+      "close": 32.2592
+    },
+    {
+      "open": 32.2135,
+      "high": 33.8526,
+      "low": 30.8584,
+      "close": 32.8518
+    },
+    {
+      "open": 33.0725,
+      "high": 34.3701,
+      "low": 31.5962,
+      "close": 33.391
+    },
+    {
+      "open": 33.2241,
+      "high": 33.2751,
+      "low": 30.4492,
+      "close": 31.058
+    },
+    {
+      "open": 31.4003,
+      "high": 32.9447,
+      "low": 30.5554,
+      "close": 31.993
+    },
+    {
+      "open": 32.1421,
+      "high": 33.1341,
+      "low": 31.1586,
+      "close": 32.5883
+    },
+    {
+      "open": 32.5462,
+      "high": 32.8836,
+      "low": 30.7995,
+      "close": 31.4681
+    },
+    {
+      "open": 31.6344,
+      "high": 32.3485,
+      "low": 30.5134,
+      "close": 31.4036
+    },
+    {
+      "open": 31.4389,
+      "high": 32.2048,
+      "low": 30.4171,
+      "close": 31.3306
+    },
+    {
+      "open": 31.372,
+      "high": 32.1404,
+      "low": 30.3731,
+      "close": 31.2751
+    },
+    {
+      "open": 31.2929,
+      "high": 32.0852,
+      "low": 30.3402,
+      "close": 31.2468
+    }
+  ],
+  "generated_at_utc": "2026-11-21T20:58:32.045251+00:00",
+  "seed": 0,
+  "torch_version": "2.15.0+cpu",
+  "model_revision": "f4e68697d9d5aed55cef5c96aabc3376bcad9f81",
+  "tokenizer_revision": "26966d0035065a0cae0ebad7af8ece35bc1fb51c",
+  "origin_bar_time_local": "2026-11-22T03:25:00",
+  "source_timezone": "Asia/Yangon",
+  "origin_close": 28.0,
+  "input_sha256": "b1fd938300622e2d5aa221e6776455a13f52d70c5327a409874a45867355bce3",
+  "forecast_delta": [
+    0.6109,
+    4.2592,
+    4.8518,
+    5.391,
+    3.058,
+    3.993,
+    4.5883,
+    3.4681,
+    3.4036,
+    3.3306,
+    3.2751,
+    3.2468
+  ],
+  "inference_seconds": 0.877,
+  "lookback_bars": 256,
+  "source": "official-kronos-inference-cpu",
+  "research_only": true,
+  "run_url": "https://github.com/sharedbyatt-maker/trx-signal-web/actions/runs/44949001357",
+  "code_revision": "6322c1cd18fde6414e8989f5b012e1c7758479ac"
+}

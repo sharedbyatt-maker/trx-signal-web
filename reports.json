@@ -1,6 +1,6 @@
 {
   "schema": "kronos-daily-reports-v1",
-  "updated_at_utc": "2026-11-21T15:26:06.438093+00:00",
+  "updated_at_utc": "2026-11-21T20:58:45.873026+00:00",
   "calendar": "Asia/Bangkok",
   "retention_days": 30,
   "unavailable_forecasts": 0,
@@ -2661,63 +2661,67 @@
       "day_local": "2026-11-21",
       "timeframe": 1,
       "model": "Kronos-mini",
-      "targets": 33,
+      "targets": 44,
       "horizons": [
         {
           "horizon": 3,
-          "targets": 3,
+          "targets": 4,
           "forecasts": [
             "forecasts/20261120103011124-1-bc5708a066321e0c.json",
             "forecasts/20261121103010018-1-5cf99cb663de548f.json",
-            "forecasts/20261121103010438-1-e906ee281dd2a176.json"
+            "forecasts/20261121103010438-1-e906ee281dd2a176.json",
+            "forecasts/20261121103010926-1-8d5b48d1b9ca2fef.json"
           ],
-          "error": 0.45119999999999993,
-          "persistence": 3,
-          "random": 4.499999999999999,
-          "majority": 6
+          "error": 2.9028,
+          "persistence": 6,
+          "random": 7.499999999999999,
+          "majority": 12
         },
         {
           "horizon": 6,
-          "targets": 3,
+          "targets": 4,
           "forecasts": [
             "forecasts/20261120103011124-1-bc5708a066321e0c.json",
             "forecasts/20261121103010018-1-5cf99cb663de548f.json",
-            "forecasts/20261121103010438-1-e906ee281dd2a176.json"
+            "forecasts/20261121103010438-1-e906ee281dd2a176.json",
+            "forecasts/20261121103010926-1-8d5b48d1b9ca2fef.json"
           ],
-          "error": 7.902799999999999,
-          "persistence": 6,
-          "random": 8.437500000000002,
-          "majority": 16
+          "error": 9.2339,
+          "persistence": 10,
+          "random": 12.500000000000004,
+          "majority": 26
         },
         {
           "horizon": 12,
-          "targets": 3,
+          "targets": 4,
           "forecasts": [
             "forecasts/20261120103011124-1-bc5708a066321e0c.json",
             "forecasts/20261121103010018-1-5cf99cb663de548f.json",
-            "forecasts/20261121103010438-1-e906ee281dd2a176.json"
+            "forecasts/20261121103010438-1-e906ee281dd2a176.json",
+            "forecasts/20261121103010926-1-8d5b48d1b9ca2fef.json"
           ],
-          "error": 17.1859,
-          "persistence": 14,
-          "random": 16.317382812499996,
-          "majority": 30
+          "error": 18.013,
+          "persistence": 16,
+          "random": 19.475585937499996,
+          "majority": 44
         }
       ],
       "forecasts": [
         "forecasts/20261120103011124-1-bc5708a066321e0c.json",
         "forecasts/20261121103010018-1-5cf99cb663de548f.json",
-        "forecasts/20261121103010438-1-e906ee281dd2a176.json"
+        "forecasts/20261121103010438-1-e906ee281dd2a176.json",
+        "forecasts/20261121103010926-1-8d5b48d1b9ca2fef.json"
       ],
-      "error": 90.722,
-      "persistence": 83,
-      "random": 108.2373046875,
-      "majority": 190
+      "error": 105.5249,
+      "persistence": 118,
+      "random": 146.7783203125,
+      "majority": 302
     },
     {
       "day_local": "2026-11-21",
       "timeframe": 5,
       "model": "Kronos-mini",
-      "targets": 36,
+      "targets": 47,
       "horizons": [
         {
           "horizon": 1,
@@ -2734,53 +2738,57 @@
         },
         {
           "horizon": 3,
-          "targets": 3,
+          "targets": 4,
           "forecasts": [
             "forecasts/20261120103011124-5-9db078d0ff24847b.json",
             "forecasts/20261121103010017-5-9705cd86785559db.json",
-            "forecasts/20261121103010437-5-276756c65d41ce17.json"
+            "forecasts/20261121103010437-5-276756c65d41ce17.json",
+            "forecasts/20261121103010925-5-6f1c6226e0c710ed.json"
           ],
-          "error": 11.3582,
-          "persistence": 14,
-          "random": 16.3626708984375,
-          "majority": 42
+          "error": 14.4784,
+          "persistence": 17,
+          "random": 20.290283203125,
+          "majority": 54
         },
         {
           "horizon": 6,
-          "targets": 3,
+          "targets": 4,
           "forecasts": [
             "forecasts/20261120103011124-5-9db078d0ff24847b.json",
             "forecasts/20261121103010017-5-9705cd86785559db.json",
-            "forecasts/20261121103010437-5-276756c65d41ce17.json"
+            "forecasts/20261121103010437-5-276756c65d41ce17.json",
+            "forecasts/20261121103010925-5-6f1c6226e0c710ed.json"
           ],
-          "error": 9.0841,
-          "persistence": 9,
-          "random": 15.828063134104013,
-          "majority": 90
+          "error": 10.2986,
+          "persistence": 11,
+          "random": 20.45092547312379,
+          "majority": 118
         },
         {
           "horizon": 12,
-          "targets": 3,
+          "targets": 4,
           "forecasts": [
             "forecasts/20261120103011124-5-9db078d0ff24847b.json",
             "forecasts/20261121103010017-5-9705cd86785559db.json",
-            "forecasts/20261121103010437-5-276756c65d41ce17.json"
+            "forecasts/20261121103010437-5-276756c65d41ce17.json",
+            "forecasts/20261121103010925-5-6f1c6226e0c710ed.json"
           ],
-          "error": 31.789,
-          "persistence": 23,
-          "random": 28.612073848060362,
-          "majority": 164
+          "error": 38.5693,
+          "persistence": 29,
+          "random": 36.536237712972365,
+          "majority": 230
         }
       ],
       "forecasts": [
         "forecasts/20261120103011124-5-9db078d0ff24847b.json",
         "forecasts/20261121103010017-5-9705cd86785559db.json",
-        "forecasts/20261121103010437-5-276756c65d41ce17.json"
+        "forecasts/20261121103010437-5-276756c65d41ce17.json",
+        "forecasts/20261121103010925-5-6f1c6226e0c710ed.json"
       ],
-      "error": 193.048,
-      "persistence": 182,
-      "random": 241.668635824195,
-      "majority": 1106
+      "error": 238.5316,
+      "persistence": 213,
+      "random": 300.4274464815798,
+      "majority": 1502
     }
   ],
   "note": "MAE in walk steps; overlapping targets are correlated. No next-round accuracy claim."
