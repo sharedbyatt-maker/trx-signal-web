@@ -1,5 +1,5 @@
 {
-  "attempt_at_utc": "2026-11-24T16:16:36.987238+00:00",
+  "attempt_at_utc": "2026-11-25T00:48:19.908293+00:00",
   "status": "failed",
   "timeframe": 1,
   "reason": "Source feed is stale or future-dated; no inference published"
