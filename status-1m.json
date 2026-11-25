@@ -1,6 +1,6 @@
 {
-  "attempt_at_utc": "2026-11-25T09:15:56.499617+00:00",
-  "status": "failed",
+  "attempt_at_utc": "2026-11-25T19:18:02.154626+00:00",
+  "status": "ready",
   "timeframe": 1,
-  "reason": "Source feed is stale or future-dated; no inference published"
+  "latest_file": "forecasts/20261125103011158-1-bef7e5db83192670.json"
 }

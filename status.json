@@ -1,20 +1,20 @@
 {
-  "attempt_at_utc": "2026-11-25T09:15:54.053608+00:00",
-  "status": "failed",
+  "attempt_at_utc": "2026-11-25T19:17:45.416864+00:00",
+  "status": "ready",
   "timeframes": {
     "1": {
-      "attempt_at_utc": "2026-11-25T09:15:56.499617+00:00",
-      "status": "failed",
+      "attempt_at_utc": "2026-11-25T19:18:02.154626+00:00",
+      "status": "ready",
       "timeframe": 1,
-      "reason": "Source feed is stale or future-dated; no inference published"
+      "latest_file": "forecasts/20261125103011158-1-bef7e5db83192670.json"
     },
     "5": {
-      "attempt_at_utc": "2026-11-25T09:15:55.075017+00:00",
-      "status": "failed",
+      "attempt_at_utc": "2026-11-25T19:17:46.106212+00:00",
+      "status": "ready",
       "timeframe": 5,
-      "reason": "Source feed is stale or future-dated; no inference published"
+      "latest_file": "forecasts/20261125103011157-5-2f5aaf95a0644cd0.json"
     }
   },
   "schedule_minutes": 5,
-  "reason": "5m inference: Source feed is stale or future-dated; no inference published; 1m inference: Source feed is stale or future-dated; no inference published"
+  "reason": ""
 }
