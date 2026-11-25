@@ -1166,7 +1166,7 @@ def fetch_feed(limit,timeout):
             source='trongrid'
             from trongrid_feed import LIVE_TRONGRID
             with LOCK:live=copy.deepcopy(STATE.get('history') or [])
-            response=LIVE_TRONGRID.fetch(tg['key'],live)
+            response=LIVE_TRONGRID.fetch(tg['key'],live,recovery=True)
             if store.trongrid_config()[0]!=tg_revision:
                 raise ValueError('TronGrid settings changed during fetch; retrying.')
             if globals().get('_record_external_feed'):_record_external_feed(response)
