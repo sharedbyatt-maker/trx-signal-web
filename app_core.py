@@ -1269,12 +1269,23 @@ def engine_loop():
                     if path.exists() and store.trongrid_config()[1]['mode'] in ('backup', 'live'):
                         from trongrid_recovery import read_snapshot
                         seed = read_snapshot(path, parse_history, MAX_FULL_ROWS)
-                        if not all_rows or seed[-1]['issue_int'] > all_rows[-1]['issue_int']:
+                        # Merge the verified recovery snapshot with the current live
+                        # buffer. Compare the OLDEST issue, not the newest: a backfill
+                        # normally ends at (or just behind) the live cursor, so comparing
+                        # the newest issue silently discarded all recovered older history.
+                        if (not all_rows or
+                                seed[0]['issue_int'] < all_rows[0]['issue_int'] or
+                                len(seed) > len(all_rows)):
+                            if all_rows:
+                                merged = {r['issue']: r for r in seed}
+                                # Current live rows win on any overlapping issue.
+                                merged.update({r['issue']: r for r in all_rows})
+                                seed = sorted(merged.values(), key=lambda r: r['issue_int'])[-MAX_FULL_ROWS:]
                             from trongrid_feed import RoundResponse
                             recovered = RoundResponse([{'issue': r['issue'], 'number': r['number'],
                                                         'time': r['block_time']} for r in seed])
-                            # The snapshot supersedes the old buffer. The usual
-                            # engine replay keeps the existing settlement cursor.
+                            # The merged snapshot seeds full chart history while the
+                            # existing settlement cursor prevents replaying old alerts.
                             have_full = False
                             recovery_seeded = True
             res = recovered or fetch_feed(MAX_FULL_ROWS if not have_full or admin_refresh else TAIL_LIMIT,timeout_sec)
