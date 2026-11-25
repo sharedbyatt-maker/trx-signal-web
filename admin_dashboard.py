@@ -461,7 +461,6 @@ def install_admin(core, health_fn, l1_service, cache_clear, password_hash=None, 
     def probe_trongrid(value):
         if not value['key']:raise ValueError('Enter a TronGrid API key before checking.')
         with core.LOCK:live=copy.deepcopy(core.STATE.get('history') or [])
-        if not live:raise ValueError('Wait for live TRX rounds before checking TronGrid.')
         response=TronGridFeed().fetch(value['key'],live,probe=True)
         rows=response.json()
         recent={r['issue']:r['number'] for r in live[-50:]}
