@@ -506,7 +506,7 @@ def install_admin(core, health_fn, l1_service, cache_clear, password_hash=None, 
         def work():
             adapter = TronGridFeed()
             try:
-                for _ in range(240):
+                for _ in range(10000):
                     if store.trongrid_config()[0] != revision:
                         raise ValueError('TronGrid settings changed. Reload and resume.')
                     additions = extend_rows(rows, adapter.fetch(value['key'], rows, recovery=True),
@@ -529,7 +529,7 @@ def install_admin(core, health_fn, l1_service, cache_clear, password_hash=None, 
                     with recovery_lock:
                         recovery.update(latest_issue=rows[-1]['issue'], added=recovery['added'] + len(additions))
                     time.sleep(0.3)
-                raise ValueError('Recovery paused after 960 rounds. Resume to continue.')
+                raise ValueError('Recovery paused after 40000 rounds. Resume to continue.')
             except (ValueError, RuntimeError) as exc:
                 with recovery_lock:
                     recovery.update(status='failed', error=str(exc))
