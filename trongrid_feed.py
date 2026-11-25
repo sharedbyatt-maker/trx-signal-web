@@ -155,7 +155,7 @@ class TronGridFeed:
             candidate = {**self.rows, **additions}
             recent = {r['issue']: r['number'] for r in live[-50:]}
             overlap = [r for r in candidate.values() if r['issueNumber'] in recent]
-            if len(overlap) < 3 or any(recent[r['issueNumber']] != r['number'] for r in overlap):
+            if live and (len(overlap) < 3 or any(recent[r['issueNumber']] != r['number'] for r in overlap)):
                 self.rows = {}
                 raise ValueError('TronGrid results do not match at least 3 recent live rounds.')
             self.rows = {t: r for t, r in sorted(candidate.items())[-64:]}
