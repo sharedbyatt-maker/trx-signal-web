@@ -2,6 +2,18 @@
   "schema": "kronos-index-v1",
   "forecasts": [
     {
+      "file": "forecasts/20261207103010722-1-624cc862acf86c9f.json",
+      "timeframe": 1,
+      "origin_issue": "20261207103010722",
+      "generated_at_utc": "2026-12-07T12:02:26.106694+00:00"
+    },
+    {
+      "file": "forecasts/20261207103010722-5-ae509acb08af751a.json",
+      "timeframe": 5,
+      "origin_issue": "20261207103010722",
+      "generated_at_utc": "2026-12-07T12:02:09.268748+00:00"
+    },
+    {
       "file": "forecasts/20261207103010157-1-0cc567b20794defb.json",
       "timeframe": 1,
       "origin_issue": "20261207103010157",
