@@ -1,6 +1,6 @@
 {
-  "attempt_at_utc": "2026-12-11T03:59:45.086211+00:00",
-  "status": "ready",
+  "attempt_at_utc": "2026-12-11T20:32:34.578319+00:00",
+  "status": "failed",
   "timeframe": 1,
-  "latest_file": "forecasts/20261211103010239-1-941d7e2d7b82bb0b.json"
+  "reason": "At least 128 valid rounds required"
 }

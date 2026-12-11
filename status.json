@@ -1,20 +1,20 @@
 {
-  "attempt_at_utc": "2026-12-11T03:59:31.959244+00:00",
-  "status": "ready",
+  "attempt_at_utc": "2026-12-11T20:32:34.299940+00:00",
+  "status": "failed",
   "timeframes": {
     "1": {
-      "attempt_at_utc": "2026-12-11T03:59:45.086211+00:00",
-      "status": "ready",
+      "attempt_at_utc": "2026-12-11T20:32:34.578319+00:00",
+      "status": "failed",
       "timeframe": 1,
-      "latest_file": "forecasts/20261211103010239-1-941d7e2d7b82bb0b.json"
+      "reason": "At least 128 valid rounds required"
     },
     "5": {
-      "attempt_at_utc": "2026-12-11T03:59:32.792820+00:00",
-      "status": "ready",
+      "attempt_at_utc": "2026-12-11T20:32:34.440708+00:00",
+      "status": "failed",
       "timeframe": 5,
-      "latest_file": "forecasts/20261211103010239-5-2f503ee6a2390148.json"
+      "reason": "At least 128 valid rounds required"
     }
   },
   "schedule_minutes": 5,
-  "reason": ""
+  "reason": "5m inference: At least 128 valid rounds required; 1m inference: At least 128 valid rounds required"
 }
