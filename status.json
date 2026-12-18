@@ -1,15 +1,15 @@
 {
-  "attempt_at_utc": "2026-12-17T22:40:33.909315+00:00",
+  "attempt_at_utc": "2026-12-18T01:45:56.041216+00:00",
   "status": "failed",
   "timeframes": {
     "1": {
-      "attempt_at_utc": "2026-12-17T22:40:34.451765+00:00",
+      "attempt_at_utc": "2026-12-18T01:45:56.492063+00:00",
       "status": "failed",
       "timeframe": 1,
       "reason": "At least 128 valid rounds required"
     },
     "5": {
-      "attempt_at_utc": "2026-12-17T22:40:34.065663+00:00",
+      "attempt_at_utc": "2026-12-18T01:45:56.173453+00:00",
       "status": "failed",
       "timeframe": 5,
       "reason": "At least 128 valid rounds required"
